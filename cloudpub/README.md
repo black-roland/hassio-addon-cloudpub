@@ -80,4 +80,4 @@
 
 [latest-version-shield]: https://img.shields.io/github/package-json/v/black-roland/hassio-addon-cloudpub?filename=cloudpub%2Fconfig.json&style=flat-square&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&cacheSeconds=86400
 [downloads-approximation-shield]: https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmansmarthome.info%2Fexports%2Fstats%2Fcontainers%2Fcloudpub.json&query=badge&style=flat-square&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86&color=%234b0&cacheSeconds=86400
-[maintenance-shield]: https://img.shields.io/maintenance/%D0%B4%D0%B0/2026?style=flat-square&label=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F%3F
+[maintenance-shield]: https://img.shields.io/maintenance/%D0%B4%D0%B0/2027?style=flat-square&label=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F%3F
